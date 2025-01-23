@@ -1,0 +1,2 @@
+Welcome to the Boring-things-to-do wiki!
+This is a Chinese student.Written when bored，You don't need to pay attention to anything.Because you just need to simply pull，According to the suffix run, yes,It's that simple
